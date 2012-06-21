@@ -32,7 +32,7 @@ this directory, run ``python setup.py install``.
 * Double click on the Numpy installer
 
 Now, we are ready to install XUTools
-* Download [XUTools](https://github.com/gabriel-weaver/xutools/zipball/v0.4.7)
+* Download [XUTools](https://github.com/gabriel-weaver/xutools/)
 * Unzip the zip file 
 * For notation purposes, let XUTOOLS_HOME denote the unzipped XUTools directory.  
 You can move XUTOOLS_HOME to somewhere that you want to install XUTOOLS.
@@ -48,7 +48,7 @@ writing and will be fixed.
 
 
 ### Installation (OS X/Linux)
-* Download [XUTools](https://github.com/gabriel-weaver/xutools/zipball/v0.4.7)
+* Download [XUTools](https://github.com/gabriel-weaver/xutools/)
 * Unzip the zip file if OS X does not do so for you automatically.
 * For notation purposes, let XUTOOLS_HOME denote the unzipped XUTools directory.
 You can move XUTOOLS_HOME to somewhere that you want to install XUTOOLS (``/usr/local/``)
