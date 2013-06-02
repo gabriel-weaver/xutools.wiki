@@ -47,7 +47,7 @@ Currently, the XUTools Grammar Library is implemented as a set of grammars writt
 
 **STEP 1:**  Create a class for the new language's grammar.   For this discussion, we will use  ``xutools.grammar.pyparsing.CiscoIOSGrammar`` class as an example.
 
-When we added the Cisco IOS grammar, we created the ``CiscoIOSGrammar`` class in the ``xutools/grammar/pyparsing`` directory.  Within this class, we wrote a PyParsing grammar for Cisco IOS so that the productions of that grammar correspond to instance variables.  We then defined the _GRAMMAR\_NAME_ as well as the language names for the grammar productions we want to process with XUTools (_CONFIG_, _INTERFACE_).  A grammar class needs to implement the following methods:
+When we added the Cisco IOS grammar, we created the ``CiscoIOSGrammar`` class in the ``xutools/grammar/pyparsing`` directory.  Within this class, we wrote a PyParsing grammar for Cisco IOS so that the productions of that grammar correspond to instance variables.  We then defined the _GRAMMAR\_NAME_ as well as the language names for the grammar productions we want to process with XUTools ( _CONFIG_ , _INTERFACE_).  A grammar class needs to implement the following methods:
 * _get\_grammar_:  Given a language name, get the grammar that specifies strings in that language.
 * _get\_language\_name_:  Get all language names defined for this grammar.
 * _get\_label\_for\_match_:  Get the label to associate with a match for a language name.  Note that we use the ``setResultsName`` method from PyParsing to set a label upon parsing for most productions.  One an also, however, use the ``match\_idx`` to assign a number that captures the document order of matches.
