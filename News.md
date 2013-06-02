@@ -15,7 +15,7 @@
 ( [Home](Home) | [Documentation](Documentation) | **[News](News)** | [Blog](Blog) )
 # XUTools:  eXTended UNIX Text-Processing Tools - News
 * 1/17/2013: Successful XUTools-Based Ph.D Defense :)
-* 12/13/2012:  Presentation at USENIX LISA (https://www.usenix.org/conference/lisa12/xutools-unix-commands-processing-next-generation-structured-text)
+* 12/13/2012:  Presentation at [USENIX LISA](https://www.usenix.org/conference/lisa12/xutools-unix-commands-processing-next-generation-structured-text)
 * 6/20/2012:  Presentation at the I3P Consortium Meeting (Dartmouth)
 * 6/7/2012:  Presentation at the Dartmouth Lake-Sunapee Linux Users Group
 * 2/23/2012:  Presentation at the IEEE Power and Engineering Conference at Illinois [PECI 2012](http://peci.ece.illinois.edu/).
