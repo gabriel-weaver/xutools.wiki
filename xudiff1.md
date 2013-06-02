@@ -61,7 +61,7 @@ There are likely plenty so please report bugs.  We want to make these tools as s
 Gabriel A. Weaver
 
 ## <a id="SEE_ALSO"></a> SEE ALSO
-diff(1), [xugrep(1)](xugrep1), [xupath(1)](xupath), [xuwc(1)](xuwc1).
+diff(1), [xugrep(1)](xugrep1), [xupath(1)](xupath1), [xuwc(1)](xuwc1).
 
 ---
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/3.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-nc-sa/3.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">XUTools Wiki</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="https://github.com/gabriel-weaver/xutools/wiki" property="cc:attributionName" rel="cc:attributionURL">Gabriel A. Weaver</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/3.0/">Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License</a>.
