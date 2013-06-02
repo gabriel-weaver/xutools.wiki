@@ -16,7 +16,7 @@
 xuwc - Count the number of strings in the language of a grammar production.
 
 ## <a id="SYNOPSIS"></a> SYNOPSIS
-**xuwc [_--count_][_--re\_count_][_--context_][_--re\_context_]** _xupath_ _file_ **...**
+**xuwc [_--count_][_--container_]** _xupath_ _file_ **...**
 
 ## <a id="DESCRIPTION"></a> DESCRIPTION
 xuwc(1) generalizes wc(1) to count the number of strings in the language of an xupath.  
@@ -36,42 +36,36 @@ All files are processed in the order specified.
 ## <a id="OPTIONS"></a> OPTIONS
 _--count_
 The production references that we should count.  By default, this is the final step in the provided
-xupath.  However, this may also be set to builtin:byte, builtin:character, builtin:word, or builtin:line.  
+xupath.  However, this may also be set to builtin:byte, builtin:character, builtin:word, or builtin:line.  We have not yet tested the byte and character counting on Unicode.
 
-_--count\_regexp_
-Count the number of occurrences in the language of this regular expression.  We currently use Python
-regular expressions but this may change.
-
-_--context_
+_--container_
 The context in which to report counts.  By default, this is the file.  However, it could be any step of
-the xupath.  If one uses the count option, however, context should be set to the final step in the xupath.
-
-_--re\_context_
-One could imagine (emphasis on imagine) specifying a regular expression that defines a context in which
-to report counts.  This is not implemented.
+the xupath.  If one uses the count option, however, the container unit should be set to the final component of the xupath.
 
 ## <a id="FILES"></a> FILES
-Currently, the xuwc(1) command operates on hard-coded grammars.  In future releases, however, it will operate
-on grammars in the XUPATH.  
-
+ 
 ## <a id="ENVIRONMENT"></a> ENVIRONMENT
-_XUPATH_.  The path at which the xutools grammar library resides.
 
 ## <a id="DIAGNOSTICS"></a> DIAGNOSTICS
 Currently there are no error codes.  In future releases, however, we will be thinking more carefully about
 error codes and how to report these errors back to the calling environment.
 
+## <a id="BUGS"></a> BUGS
+There are likely plenty of bugs as this release of xuwc(1) incorporates a new API for text corpora.  Bug reports are welcomed, we want to make these tools as strong as possible.
+
 ## <a id="EXAMPLES"></a> EXAMPLES
-### <a id="EXAMPLES.C"></a> C
-* ``xuwc "//cspec:function" ./data/test/c/example.v1.c``.  Count the number of functions in the C source file.
 
 ### <a id="EXAMPLES.Cisco IOS"></a> Cisco IOS
-* ``xuwc "//ios:interface" ./data/test/cisco_ios/router.v1.example``.  Count the number of Cisco IOS interfaces in the router configuration file.  
-* ``xuwc --count=builtin:line --context=ios:interface "//ios:interface/builtin:line" ./data/test/cisco_ios/router.v1.example``.  Count the number of lines within each interface
-* ``xuwc --count=builtin:byte --context=builtin:line "//ios:interface/builtin:line" ./data/test/cisco_ios/router.v1.example``.  Count the number of bytes within each line.
+* ``xuwc "/builtin:file/ios:interface" ./data/test/cisco_ios/router.v1.example``.  Count the number of Cisco IOS interfaces in the router configuration file.  
+* ``xuwc "/builtin:file/ios:interface/builtin:line" ./data/test/cisco_ios/router.v1.example``.  Count the number of lines contained in each interface in the router configuration file.
+* ``xuwc --count=builtin:line --container=ios:interface "/builtin:file/ios:interface/builtin:line"  ./data/test/cisco_ios/router.v1.example``.  Count the number of lines contained in each interface in the router configuration file and report counts relative to interface names.
+* ``xuwc "/builtin:file/builtin:line" ./data/test/cisco_ios/router.v1.example``.  Count the number of lines per file.
+* ``xuwc --count=builtin:word --container=builtin:line "/builtin:file/ios:interface/builtin:line" ./data/test/cisco_ios/router.v1.example ./data/test/cisco_ios/router.v2.example | sort -n -k 2 | sort -k 1``.  Count the number of words per lines contained in interfaces in both files.
 
-## <a id="BUGS"></a> BUGS
-There are likely plenty of bugs as this is the first release of xuwc(1).
+### <a id="EXAMPLES.TEI XML"></a> TEI XML
+* ``xuwc "/builtin:file/tei:section" ./data/test/tei_xml/section.tei.v1.xml``.  Count the number of sections per file in this security policy.
+* ``xuwc --count=tei:paragraph --container=tei:section "/tei:section/tei:paragraph" ./data/test/tei_xml/section.tei.v1.xml``.  Count the number of paragraphs per section in this security policy.  
+* ``xuwc --count=builtin:word --container=tei:section "/tei:section" ./data/test/tei_xml/section.tei.v1.xml``.  Count the number of words per section in this security policy.
 
 ## <a id="AUTHOR"></a> AUTHOR
 Gabriel A. Weaver
