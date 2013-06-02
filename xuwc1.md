@@ -71,7 +71,7 @@ There are likely plenty of bugs as this release of xuwc(1) incorporates a new AP
 Gabriel A. Weaver
 
 ## <a id="SEE_ALSO"></a> SEE ALSO
-wc(1), [xudiff(1)](xudiff1), [xugrep(1)](xugrep1).
+wc(1), [xudiff(1)](xudiff1), [xupath(1)](xupath1), [xugrep(1)](xugrep1).
 
 ---
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/3.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-nc-sa/3.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">XUTools Wiki</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="https://github.com/gabriel-weaver/xutools/wiki" property="cc:attributionName" rel="cc:attributionURL">Gabriel A. Weaver</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/3.0/">Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License</a>.
