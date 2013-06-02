@@ -32,7 +32,7 @@ this directory, run ``python setup.py install``.
 * Double click on the Numpy installer
 
 Now, we are ready to install XUTools
-* Download [XUTools](https://github.com/gabriel-weaver/xutools/)
+* Download [XUTools](https://github.com/gabriel-weaver/xutools/tree/v0.7.5)
 * Unzip the zip file 
 * For notation purposes, let XUTOOLS_HOME denote the unzipped XUTools directory.  
 You can move XUTOOLS_HOME to somewhere that you want to install XUTOOLS.
