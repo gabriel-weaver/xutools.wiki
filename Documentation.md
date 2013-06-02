@@ -53,17 +53,12 @@ writing and will be fixed.
 * For notation purposes, let XUTOOLS_HOME denote the unzipped XUTools directory.
 You can move XUTOOLS_HOME to somewhere that you want to install XUTOOLS (``/usr/local/``)
 * ``$ cd XUTOOLS_HOME``
-* ``$ make test``.  All of the test cases should pass.  Currently, you should see 
-a some output that corresponds to visual verification of behavior.  This is bad test
-writing and will be fixed.
-* ``$ export PATH=$PATH:$XUTOOLS_HOME/src/xutools/cmd``
-* ``$ export PYTHONPATH=$PYTHONPATH:$XUTOOLS_HOME/src/``
+* ``$ make test``.  All of the test cases should pass. 
+* ``source config/xutools.env``
 * Try some of the usage EXAMPLES for [xugrep(1)](https://github.com/gabriel-weaver/xutools/wiki/xugrep1),
 [xuwc(1)](https://github.com/gabriel-weaver/xutools/wiki/xuwc1), and [xudiff(1)](https://github.com/gabriel-weaver/xutools/wiki/xudiff1).  Please note that the example data files reside in XUTOOLS_HOME.
 * You are ready to go!  Stay tuned for more.
 
-## XUTools API
-To Be Done...
 
 ---
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/3.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-nc-sa/3.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">XUTools Wiki</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="https://github.com/gabriel-weaver/xutools/wiki" property="cc:attributionName" rel="cc:attributionURL">Gabriel A. Weaver</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/3.0/">Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License</a>.
